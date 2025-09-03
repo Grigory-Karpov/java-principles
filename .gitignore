@@ -1,0 +1,6 @@
+# Папки и файлы IntelliJ IDEA
+.idea/
+*.iml
+
+# Папка с результатами сборки Maven
+target/
